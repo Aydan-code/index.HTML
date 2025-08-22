@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feedback Page</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      /* background-color: #f3f4f6; */
+      color: #333;
+    }
+    h2, h3 {
+      color: #111827;
+    }
+
+    /* Top navbar */
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background-color: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    header .logo {
+      font-weight: bold;
+    }
+    nav a {
+      margin: 0 10px;
+      text-decoration: none;
+      background: #4a5d8c;
+      color: white;
+      padding: 6px 12px;
+      border-radius: 6px;
+    }
+    nav a:hover {
+      background: #324063;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #ddd;
+      margin: 0px 57px;
+    }
+    h2 {
+      text-align: left;
+      color: #111827;
+      font-size: 50px;
+      margin: 0px 45px 10px 45px;
+    }
+
+    /* Main feedback section */
+    .container {
+        width: 100%;
+        margin: 20px auto;
+      display: flex;
+      justify-content: space-around;
+      align-items: center;
+      /* padding: 40px;
+      gap: 30px; */
+      background: #ffffff;
+    }
+    .form-box {
+      background: #c6c9c9;
+      padding: 41px;
+      border-radius: 10px;
+      width: 40%;
+    }
+    .form-box input,
+    .form-box textarea {
+      border: none;
+      padding: 7px;
+      border-radius: 6px;
+    }
+    .form-box textarea {
+      height: 80px;
+        width: 500px;
+    }
+    .form-box label {
+      display: block;
+      margin: 5px 0;
+    }
+    .form-box button {
+      background: #4a5d8c;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .form-box button:hover {
+      background: #324063;
+    }
+    .topics{
+        display: flex;
+        
+        align-items: center;
+    }
+    .topics h2{
+        margin: 5px;
+        font-size: 12px
+    }
+    .input1{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    /* Image side */
+    .image-box {
+      width: 46%;
+    }
+    .image-box img {
+      width: 100%;
+      height: 580px;
+      border-radius: 30px;
+      display: block;
+    }
+
+    /* Bottom section */
+    .bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      padding: 50px 70px;
+      /* background: #f9fafb; */
+    }
+    .bottom-left {
+      max-width: 250px;
+    }
+    .bottom-right {
+      background: #44639e;
+      padding: 10px;
+      border-radius: 10px;
+        text-align: left;
+        width: 400px;
+    }
+    .bottom-right p {
+      color: white;
+      margin-left: 17px;
+    }
+    .common{
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+    }
+    .bottom-right input {   
+        width: 60%;
+      background-color: rgb(205, 201, 201);
+      color: white;  
+      padding: 8px 7px;
+      border: none;
+      border-radius: 6px;
+    }
+    .bottom-right button {
+      color: rgb(0, 0, 0);
+      border: none;
+      padding: 8px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    .bottom-right button:hover {
+      background: #e7e7e8;
+    }
+    .bottom-left h3 {
+      border-bottom: 2px solid #333; /* başlığın altında xətt */
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+     .sub-section {
+     display: flex;
+     gap: 40px; /* sol və sağ tərəf arası məsafə */
+     align-items: flex-start; /* yuxarıdan düzlə */
+     margin-top: 20px; /* yuxarıdan boşluq */
+    }
+     .sub-section p {
+     margin: 0;
+     font-weight: bold;
+     min-width: 200px; /* soldakı mətnin eni sabit olsun */
+    }
+
+     .sub-section ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column; /* alt-alta düzülmə */
+      gap: 5px;
+      margin: 0;
+      padding: 0;
+    }
+     .sub-section ul li {
+       color: rgb(0, 0, 0);
+       font-weight: bold;
+       margin-bottom: 6px; /* elementlər arası məsafə */
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="logo">Beginner <br> HTML</div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">Tutorial</a>
+      <a href="#">Sample</a>
+      <a href="#">Contact</a>
+      <a href="#">Reach out</a>
+    </nav>
+  </header>
+    <hr>
+      <h2>We'd love your <br> feedback!</h2>
+    <hr>
+  <!-- Feedback Section -->
+  <div class="container">
+    <div class="form-box">
+        <h3>Full Name</h3>
+      <input type="text" placeholder="Enter your name" size="70">
+        <h3>Email Adress</h3>
+      <input type="email" placeholder="your.email@example.com" size="70">
+        <h3>Share you thoughts</h3>
+      <textarea placeholder="What did you learn?" style="width: 485; height: 85;"></textarea>
+      
+      <div class="topic">
+    <h3>What topics interest you?</h3>
+      <div class="topics">
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Basics</h2>
+        </div>
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Forms</h2>
+        </div>
+    </div>
+       <div class="topics">
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Best</h2>
+        </div>
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Elements</h2>
+        </div>
+    </div>
+           <div class="topics">
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Attributes</h2>
+        </div>
+        <div class="input1">
+            <input type="checkbox">
+            <h2>HTML Resources</h2>
+        </div>
+    </div>
+    </div>
+
+      <button>Submit</button>
+    </div>
+
+    <div class="image-box">
+<img src="img/6a073fcc-49f2-4922-9ff8-7bf77614b06b.png" alt="Tiger">
+</div>
+  </div>
+
+  <!-- Bottom Section -->
+  <div class="bottom">
+    <div class="bottom-left">
+      <h3>HTML Learning</h3>
+       <div class="sub-section">
+      <p>Your journey starts <br> here!</p>
+      <ul>
+        <li>Home</li>
+        <li>Structure</li>
+        <li>Tips</li>
+        <li>Content</li>
+      </ul>
+    </div>
+</div>
+    <div class="bottom-right">
+      <p>Join our newsletter for updates.</p>
+      <div class="common">
+          <input type="email" placeholder="Your email address">
+          <button>Subscribe</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+
